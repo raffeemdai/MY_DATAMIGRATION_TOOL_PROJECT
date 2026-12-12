@@ -1,4 +1,7 @@
 # VeriShift AI — Data Migration Validation & Reconciliation Platform
+
+<img width="1774" height="887" alt="image" src="https://github.com/user-attachments/assets/4235d407-428c-4d65-9bbf-aebe7952cb49" />
+
 ## Product Concept, Architecture, MVP Scope, and Development Roadmap
 
 **Confirmed product name:** VeriShift AI  
